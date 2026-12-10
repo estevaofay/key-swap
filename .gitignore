@@ -1,0 +1,4 @@
+# Private signing key and its keychain password: never commit.
+.signing/
+build/
+.DS_Store
